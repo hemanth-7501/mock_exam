@@ -1,0 +1,14 @@
+{
+    "admin": {
+        "password": "admin",
+        "role": "admin"
+    },
+    "Dayanand K K": {
+        "password": "ds@815",
+        "role": "student"
+    },
+    "dayanand k k": {
+        "password": "ds@815",
+        "role": "student"
+    }
+}
